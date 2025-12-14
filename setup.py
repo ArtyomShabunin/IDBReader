@@ -7,7 +7,7 @@ setup(
     name="idb-reader",
     version="0.1.0",
     author="",
-    description="Библиотека для чтения IDB архивов SPPA-3000T",
+    description="Библиотека для чтения IDB архивов SPPA-3000T и backup баз данных InfluxDB",
     long_description=long_description,
     long_description_content_type="text/markdown",
     url="https://github.com/yourusername/idb-reader",
@@ -26,4 +26,9 @@ setup(
     install_requires=[
         "pandas>=1.3.0",
     ],
+    extras_require={
+        "influxdb": [
+            "influxio>=0.1.0",  # Для чтения TSM файлов InfluxDB
+        ],
+    },
 )

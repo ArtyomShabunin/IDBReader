@@ -1,0 +1,162 @@
+{
+  "name": "aom",
+  "version": "3.12.1",
+  "build": "ha237518_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+  "subdir": "osx-arm64",
+  "fn": "aom-3.12.1-ha237518_0.conda",
+  "md5": "e63e54041a5105514af6861d44bbe803",
+  "url": "https://repo.anaconda.com/pkgs/main/osx-arm64/aom-3.12.1-ha237518_0.conda",
+  "sha256": "370734fef68018194e3c52914d572ffc8a803195a3fa75004b0e7b2611fbb585",
+  "depends": [
+    "libcxx >=14.0.6",
+    "__osx >=11.1"
+  ],
+  "constrains": [],
+  "license": "BSD-2-Clause",
+  "timestamp": 1754917631000,
+  "size": 2562682,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/miniconda3/pkgs/aom-3.12.1-ha237518_0.conda",
+  "extracted_package_dir": "/opt/miniconda3/pkgs/aom-3.12.1-ha237518_0",
+  "files": [
+    "bin/aomdec",
+    "bin/aomenc",
+    "include/aom/aom.h",
+    "include/aom/aom_codec.h",
+    "include/aom/aom_decoder.h",
+    "include/aom/aom_encoder.h",
+    "include/aom/aom_external_partition.h",
+    "include/aom/aom_frame_buffer.h",
+    "include/aom/aom_image.h",
+    "include/aom/aom_integer.h",
+    "include/aom/aomcx.h",
+    "include/aom/aomdx.h",
+    "lib/libaom.3.12.1.dylib",
+    "lib/libaom.3.dylib",
+    "lib/libaom.dylib",
+    "lib/pkgconfig/aom.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/aomdec",
+        "path_type": "hardlink",
+        "sha256": "ab5dc8717e6af14f6080a03ca37f8af6fa05e9afb967f5bb562eb5320cd6b9b8",
+        "size_in_bytes": 598384,
+        "sha256_in_prefix": "ab5dc8717e6af14f6080a03ca37f8af6fa05e9afb967f5bb562eb5320cd6b9b8"
+      },
+      {
+        "_path": "bin/aomenc",
+        "path_type": "hardlink",
+        "sha256": "ff4167c3fae889dae5a91011e9a68399fb44c4f88d01e377593c7f870a25f903",
+        "size_in_bytes": 659424,
+        "sha256_in_prefix": "ff4167c3fae889dae5a91011e9a68399fb44c4f88d01e377593c7f870a25f903"
+      },
+      {
+        "_path": "include/aom/aom.h",
+        "path_type": "hardlink",
+        "sha256": "b25cc7277ade68ba9c43903c0139b8aad081a301d085f48390439ce6ebe76982",
+        "size_in_bytes": 3874,
+        "sha256_in_prefix": "b25cc7277ade68ba9c43903c0139b8aad081a301d085f48390439ce6ebe76982"
+      },
+      {
+        "_path": "include/aom/aom_codec.h",
+        "path_type": "hardlink",
+        "sha256": "ace046167692a42a258a9f017aa78dde723d2a40d00de70e4af207fc517de22c",
+        "size_in_bytes": 21330,
+        "sha256_in_prefix": "ace046167692a42a258a9f017aa78dde723d2a40d00de70e4af207fc517de22c"
+      },
+      {
+        "_path": "include/aom/aom_decoder.h",
+        "path_type": "hardlink",
+        "sha256": "b1d8724ebe05cac3d42b1f60b50ccf4a220e7ab9ef34434db5834943f92fe564",
+        "size_in_bytes": 10452,
+        "sha256_in_prefix": "b1d8724ebe05cac3d42b1f60b50ccf4a220e7ab9ef34434db5834943f92fe564"
+      },
+      {
+        "_path": "include/aom/aom_encoder.h",
+        "path_type": "hardlink",
+        "sha256": "51b50bc72575b66d535bf3b6bc0987c5fda39dd5e5f2f4109f24be5067cd7de1",
+        "size_in_bytes": 41974,
+        "sha256_in_prefix": "51b50bc72575b66d535bf3b6bc0987c5fda39dd5e5f2f4109f24be5067cd7de1"
+      },
+      {
+        "_path": "include/aom/aom_external_partition.h",
+        "path_type": "hardlink",
+        "sha256": "72ca704022a62957beb25026d919a639cfdf5049fe3fae813980691d529bdc5f",
+        "size_in_bytes": 17889,
+        "sha256_in_prefix": "72ca704022a62957beb25026d919a639cfdf5049fe3fae813980691d529bdc5f"
+      },
+      {
+        "_path": "include/aom/aom_frame_buffer.h",
+        "path_type": "hardlink",
+        "sha256": "33393bcc818b2d0c22526515b875d14a74417d29b4e8580b760469c265007ee2",
+        "size_in_bytes": 3327,
+        "sha256_in_prefix": "33393bcc818b2d0c22526515b875d14a74417d29b4e8580b760469c265007ee2"
+      },
+      {
+        "_path": "include/aom/aom_image.h",
+        "path_type": "hardlink",
+        "sha256": "e92d0eacee208ae523bf686ae2dc0c633b469a6fd48b10893cfcad413a543486",
+        "size_in_bytes": 20142,
+        "sha256_in_prefix": "e92d0eacee208ae523bf686ae2dc0c633b469a6fd48b10893cfcad413a543486"
+      },
+      {
+        "_path": "include/aom/aom_integer.h",
+        "path_type": "hardlink",
+        "sha256": "9af5a90e9cfd1290e2b763647efc7abdb1ad3113382986fcfa300f23176bb106",
+        "size_in_bytes": 2166,
+        "sha256_in_prefix": "9af5a90e9cfd1290e2b763647efc7abdb1ad3113382986fcfa300f23176bb106"
+      },
+      {
+        "_path": "include/aom/aomcx.h",
+        "path_type": "hardlink",
+        "sha256": "c3c977295f3fd0f3cfe455ba47cccd9f1680c8d2787633eff7bde29d34457c3f",
+        "size_in_bytes": 74921,
+        "sha256_in_prefix": "c3c977295f3fd0f3cfe455ba47cccd9f1680c8d2787633eff7bde29d34457c3f"
+      },
+      {
+        "_path": "include/aom/aomdx.h",
+        "path_type": "hardlink",
+        "sha256": "f81c9d35a3e782751243a1284c96b345eb297e813b2cc7221a0107c0fff203d7",
+        "size_in_bytes": 19469,
+        "sha256_in_prefix": "f81c9d35a3e782751243a1284c96b345eb297e813b2cc7221a0107c0fff203d7"
+      },
+      {
+        "_path": "lib/libaom.3.12.1.dylib",
+        "path_type": "hardlink",
+        "sha256": "39171cb4afdd513e86bc831f86c42f9c9c61a91e2f5baef6a4e19ff783c85ab0",
+        "size_in_bytes": 6873120,
+        "sha256_in_prefix": "39171cb4afdd513e86bc831f86c42f9c9c61a91e2f5baef6a4e19ff783c85ab0"
+      },
+      {
+        "_path": "lib/libaom.3.dylib",
+        "path_type": "softlink",
+        "sha256": "39171cb4afdd513e86bc831f86c42f9c9c61a91e2f5baef6a4e19ff783c85ab0",
+        "size_in_bytes": 6873120
+      },
+      {
+        "_path": "lib/libaom.dylib",
+        "path_type": "softlink",
+        "sha256": "39171cb4afdd513e86bc831f86c42f9c9c61a91e2f5baef6a4e19ff783c85ab0",
+        "size_in_bytes": 6873120
+      },
+      {
+        "_path": "lib/pkgconfig/aom.pc",
+        "prefix_placeholder": "/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_ffom7m1d6s/croot/aom_1754917425985/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "b058b5dceb6924268d7e2e727bf4ad6cbc203aa56ce04ec047ee21841bc71b2b",
+        "size_in_bytes": 791,
+        "sha256_in_prefix": "f0bab0e498a3c532f47cf238d0897b0e47492f498e57fb1a866e437f9a6bfbfc"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/miniconda3/pkgs/aom-3.12.1-ha237518_0",
+    "type": 1
+  }
+}

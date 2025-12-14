@@ -1,0 +1,74 @@
+{
+  "name": "lerc",
+  "version": "4.0.0",
+  "build": "h313beb8_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+  "subdir": "osx-arm64",
+  "fn": "lerc-4.0.0-h313beb8_0.conda",
+  "md5": "65433b7ea12413ac8ea70b98275d8d9a",
+  "url": "https://repo.anaconda.com/pkgs/main/osx-arm64/lerc-4.0.0-h313beb8_0.conda",
+  "sha256": "c158e3e808c16856171df5f9efdbe10bbb256892d0866828f0c029d05aacefae",
+  "depends": [
+    "libcxx >=14.0.6"
+  ],
+  "constrains": [],
+  "license": "Apache-2.0",
+  "timestamp": 1734423410000,
+  "size": 201182,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/miniconda3/pkgs/lerc-4.0.0-h313beb8_0.conda",
+  "extracted_package_dir": "/opt/miniconda3/pkgs/lerc-4.0.0-h313beb8_0",
+  "files": [
+    "include/Lerc_c_api.h",
+    "include/Lerc_types.h",
+    "lib/libLerc.4.dylib",
+    "lib/libLerc.dylib",
+    "lib/pkgconfig/Lerc.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/Lerc_c_api.h",
+        "path_type": "hardlink",
+        "sha256": "51c3d4c683eac91beb16e521a7ae38516ac06b867dc12e5555961cb7d1975e65",
+        "size_in_bytes": 22507,
+        "sha256_in_prefix": "51c3d4c683eac91beb16e521a7ae38516ac06b867dc12e5555961cb7d1975e65"
+      },
+      {
+        "_path": "include/Lerc_types.h",
+        "path_type": "hardlink",
+        "sha256": "4887c98b138f7cebaa4f26699e9a8647d612058892b261c37395728b3695b038",
+        "size_in_bytes": 1285,
+        "sha256_in_prefix": "4887c98b138f7cebaa4f26699e9a8647d612058892b261c37395728b3695b038"
+      },
+      {
+        "_path": "lib/libLerc.4.dylib",
+        "path_type": "hardlink",
+        "sha256": "571033fbff96a6ebbdd8ca12eb2b3f25613ccf013db28f480f2acb93faab9fca",
+        "size_in_bytes": 619376,
+        "sha256_in_prefix": "571033fbff96a6ebbdd8ca12eb2b3f25613ccf013db28f480f2acb93faab9fca"
+      },
+      {
+        "_path": "lib/libLerc.dylib",
+        "path_type": "softlink",
+        "sha256": "571033fbff96a6ebbdd8ca12eb2b3f25613ccf013db28f480f2acb93faab9fca",
+        "size_in_bytes": 619376
+      },
+      {
+        "_path": "lib/pkgconfig/Lerc.pc",
+        "prefix_placeholder": "/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_a7v2y45f8t/croot/lerc_1734423370688/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "b0e642dc440db4efe5b784cb1a7d5c36401410f2daf2790b8a1eb81dc3341d2e",
+        "size_in_bytes": 526,
+        "sha256_in_prefix": "4db7f9c3d80f55fbf2e907fd662de19abec0dcb4bd58d747705a85b3acc6d892"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/miniconda3/pkgs/lerc-4.0.0-h313beb8_0",
+    "type": 1
+  }
+}

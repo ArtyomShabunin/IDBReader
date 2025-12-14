@@ -1,0 +1,75 @@
+{
+  "name": "pixman",
+  "version": "0.46.4",
+  "build": "h09dc60e_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+  "subdir": "osx-arm64",
+  "fn": "pixman-0.46.4-h09dc60e_0.conda",
+  "md5": "c4122d5e64a872a796bc6f5b49222d91",
+  "url": "https://repo.anaconda.com/pkgs/main/osx-arm64/pixman-0.46.4-h09dc60e_0.conda",
+  "sha256": "654d26e6f92e681e309dcd6cf746d228d25ffa5de2da74ba18c1359f0f98d769",
+  "depends": [
+    "libcxx >=14.0.6",
+    "__osx >=11.1"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1755256415000,
+  "size": 206211,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/miniconda3/pkgs/pixman-0.46.4-h09dc60e_0.conda",
+  "extracted_package_dir": "/opt/miniconda3/pkgs/pixman-0.46.4-h09dc60e_0",
+  "files": [
+    "include/pixman-1/pixman-version.h",
+    "include/pixman-1/pixman.h",
+    "lib/libpixman-1.0.dylib",
+    "lib/libpixman-1.dylib",
+    "lib/pkgconfig/pixman-1.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/pixman-1/pixman-version.h",
+        "path_type": "hardlink",
+        "sha256": "eebbff4b66cbcc98b3ffa16c68a919d4a16dfcffb86cd1fb85faea4f07bcd76b",
+        "size_in_bytes": 1786,
+        "sha256_in_prefix": "eebbff4b66cbcc98b3ffa16c68a919d4a16dfcffb86cd1fb85faea4f07bcd76b"
+      },
+      {
+        "_path": "include/pixman-1/pixman.h",
+        "path_type": "hardlink",
+        "sha256": "af49363cee8b2340a215e1ea477761c2c867905c17abe129e5778bfc65033f53",
+        "size_in_bytes": 55372,
+        "sha256_in_prefix": "af49363cee8b2340a215e1ea477761c2c867905c17abe129e5778bfc65033f53"
+      },
+      {
+        "_path": "lib/libpixman-1.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "5790ef9540c3f7413c1077f97c946b990f683e698085f44b31dafee8f78dfd93",
+        "size_in_bytes": 492384,
+        "sha256_in_prefix": "5790ef9540c3f7413c1077f97c946b990f683e698085f44b31dafee8f78dfd93"
+      },
+      {
+        "_path": "lib/libpixman-1.dylib",
+        "path_type": "softlink",
+        "sha256": "5790ef9540c3f7413c1077f97c946b990f683e698085f44b31dafee8f78dfd93",
+        "size_in_bytes": 492384
+      },
+      {
+        "_path": "lib/pkgconfig/pixman-1.pc",
+        "prefix_placeholder": "/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_94eamd6m9u/croot/pixman_1755256339562/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "96148ebefe9e9bc4cfb1f200153a1bfcc0d84a7b368a5a489a40100ad4092f4d",
+        "size_in_bytes": 467,
+        "sha256_in_prefix": "6a6b06e0d9359d053fa6e48373ef1a6a0560a21fce5a3ad7c2dde75c4c0a97e3"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/miniconda3/pkgs/pixman-0.46.4-h09dc60e_0",
+    "type": 1
+  }
+}

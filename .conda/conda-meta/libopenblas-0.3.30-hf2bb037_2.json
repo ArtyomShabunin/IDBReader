@@ -1,0 +1,78 @@
+{
+  "name": "libopenblas",
+  "version": "0.3.30",
+  "build": "hf2bb037_2",
+  "build_number": 2,
+  "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+  "subdir": "osx-arm64",
+  "fn": "libopenblas-0.3.30-hf2bb037_2.conda",
+  "md5": "407dd608e0c4cfc7c3e22ce632c18412",
+  "url": "https://repo.anaconda.com/pkgs/main/osx-arm64/libopenblas-0.3.30-hf2bb037_2.conda",
+  "sha256": "711ef41c4adcab224d1f9e5382d92ea96c2ba37276db371c894fdfc822693bff",
+  "depends": [
+    "libgfortran5",
+    "__osx >=12.1",
+    "libgfortran5 >=11.2.0"
+  ],
+  "constrains": [],
+  "license": "BSD-3-Clause",
+  "timestamp": 1762889555000,
+  "size": 4338005,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/miniconda3/pkgs/libopenblas-0.3.30-hf2bb037_2.conda",
+  "extracted_package_dir": "/opt/miniconda3/pkgs/libopenblas-0.3.30-hf2bb037_2",
+  "files": [
+    "lib/libblas.dylib",
+    "lib/libcblas.dylib",
+    "lib/liblapack.dylib",
+    "lib/libopenblas.0.dylib",
+    "lib/libopenblas.dylib",
+    "lib/libopenblasp-r0.3.30.dylib"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/libblas.dylib",
+        "path_type": "softlink",
+        "sha256": "fceb30496dc6da7e0143c12f2352ab4b86506efcd8c5aa411a7ebcc9378e770e",
+        "size_in_bytes": 23106864
+      },
+      {
+        "_path": "lib/libcblas.dylib",
+        "path_type": "softlink",
+        "sha256": "fceb30496dc6da7e0143c12f2352ab4b86506efcd8c5aa411a7ebcc9378e770e",
+        "size_in_bytes": 23106864
+      },
+      {
+        "_path": "lib/liblapack.dylib",
+        "path_type": "softlink",
+        "sha256": "fceb30496dc6da7e0143c12f2352ab4b86506efcd8c5aa411a7ebcc9378e770e",
+        "size_in_bytes": 23106864
+      },
+      {
+        "_path": "lib/libopenblas.0.dylib",
+        "path_type": "softlink",
+        "sha256": "fceb30496dc6da7e0143c12f2352ab4b86506efcd8c5aa411a7ebcc9378e770e",
+        "size_in_bytes": 23106864
+      },
+      {
+        "_path": "lib/libopenblas.dylib",
+        "path_type": "softlink",
+        "sha256": "fceb30496dc6da7e0143c12f2352ab4b86506efcd8c5aa411a7ebcc9378e770e",
+        "size_in_bytes": 23106864
+      },
+      {
+        "_path": "lib/libopenblasp-r0.3.30.dylib",
+        "path_type": "hardlink",
+        "sha256": "fceb30496dc6da7e0143c12f2352ab4b86506efcd8c5aa411a7ebcc9378e770e",
+        "size_in_bytes": 23106864,
+        "sha256_in_prefix": "fceb30496dc6da7e0143c12f2352ab4b86506efcd8c5aa411a7ebcc9378e770e"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/miniconda3/pkgs/libopenblas-0.3.30-hf2bb037_2",
+    "type": 1
+  }
+}

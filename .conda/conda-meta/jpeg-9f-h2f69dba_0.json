@@ -1,0 +1,178 @@
+{
+  "name": "jpeg",
+  "version": "9f",
+  "build": "h2f69dba_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+  "subdir": "osx-arm64",
+  "fn": "jpeg-9f-h2f69dba_0.conda",
+  "md5": "8b85ae4bfc0031370f047d029d74f503",
+  "url": "https://repo.anaconda.com/pkgs/main/osx-arm64/jpeg-9f-h2f69dba_0.conda",
+  "sha256": "ad97b089c5382d38443b71b60ceb38e77085785d68d979fdc39d273c8f8e9c3e",
+  "depends": [
+    "__osx >=12.1"
+  ],
+  "constrains": [],
+  "license": "IJG",
+  "timestamp": 1757499055000,
+  "size": 224942,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/miniconda3/pkgs/jpeg-9f-h2f69dba_0.conda",
+  "extracted_package_dir": "/opt/miniconda3/pkgs/jpeg-9f-h2f69dba_0",
+  "files": [
+    "bin/cjpeg",
+    "bin/djpeg",
+    "bin/jpegtran",
+    "bin/rdjpgcom",
+    "bin/wrjpgcom",
+    "include/jconfig.h",
+    "include/jerror.h",
+    "include/jmorecfg.h",
+    "include/jpeglib.h",
+    "lib/libjpeg.9.dylib",
+    "lib/libjpeg.a",
+    "lib/libjpeg.dylib",
+    "lib/pkgconfig/libjpeg.pc",
+    "share/man/man1/cjpeg.1",
+    "share/man/man1/djpeg.1",
+    "share/man/man1/jpegtran.1",
+    "share/man/man1/rdjpgcom.1",
+    "share/man/man1/wrjpgcom.1"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/cjpeg",
+        "path_type": "hardlink",
+        "sha256": "7d235d3815d6641dea7125918b4a268acb1abf6908c6e1fcb4de872e84fec914",
+        "size_in_bytes": 72016,
+        "sha256_in_prefix": "7d235d3815d6641dea7125918b4a268acb1abf6908c6e1fcb4de872e84fec914"
+      },
+      {
+        "_path": "bin/djpeg",
+        "path_type": "hardlink",
+        "sha256": "4f0251d5669311b5dc4b0120d530f201460d7055fa6c2eb178d781d529492b64",
+        "size_in_bytes": 71104,
+        "sha256_in_prefix": "4f0251d5669311b5dc4b0120d530f201460d7055fa6c2eb178d781d529492b64"
+      },
+      {
+        "_path": "bin/jpegtran",
+        "path_type": "hardlink",
+        "sha256": "8a04d436861b430770f1c2fcbc20e280271a058155b071a3981dbd47a2b22ec7",
+        "size_in_bytes": 88752,
+        "sha256_in_prefix": "8a04d436861b430770f1c2fcbc20e280271a058155b071a3981dbd47a2b22ec7"
+      },
+      {
+        "_path": "bin/rdjpgcom",
+        "path_type": "hardlink",
+        "sha256": "1cb0ed4a8ea0368205f66081afcdbb95e87120a03028e9b58adb126323124143",
+        "size_in_bytes": 52448,
+        "sha256_in_prefix": "1cb0ed4a8ea0368205f66081afcdbb95e87120a03028e9b58adb126323124143"
+      },
+      {
+        "_path": "bin/wrjpgcom",
+        "path_type": "hardlink",
+        "sha256": "df7d2aaf66b7e2240e387c7c1b391c3dd57fe57776845ccf1cbf2bda162dd98a",
+        "size_in_bytes": 52528,
+        "sha256_in_prefix": "df7d2aaf66b7e2240e387c7c1b391c3dd57fe57776845ccf1cbf2bda162dd98a"
+      },
+      {
+        "_path": "include/jconfig.h",
+        "path_type": "hardlink",
+        "sha256": "8e24b39be034e73c8febfc49b11280cedabffe29e74a24d1d38d8aaa5c6acda2",
+        "size_in_bytes": 1757,
+        "sha256_in_prefix": "8e24b39be034e73c8febfc49b11280cedabffe29e74a24d1d38d8aaa5c6acda2"
+      },
+      {
+        "_path": "include/jerror.h",
+        "path_type": "hardlink",
+        "sha256": "7cda61a9413f996ace004b3523381170905be368b8e56067e33f15f178c96319",
+        "size_in_bytes": 14588,
+        "sha256_in_prefix": "7cda61a9413f996ace004b3523381170905be368b8e56067e33f15f178c96319"
+      },
+      {
+        "_path": "include/jmorecfg.h",
+        "path_type": "hardlink",
+        "sha256": "cd3c5e77ef5c97e4c5834db61cf569c10c407a2b3718a14a0f17b5c8de2339a9",
+        "size_in_bytes": 15251,
+        "sha256_in_prefix": "cd3c5e77ef5c97e4c5834db61cf569c10c407a2b3718a14a0f17b5c8de2339a9"
+      },
+      {
+        "_path": "include/jpeglib.h",
+        "path_type": "hardlink",
+        "sha256": "3596bf2a4b586e9d103a80abc77acbc30bb5984494106510ff3e2f01e0bd7d79",
+        "size_in_bytes": 49408,
+        "sha256_in_prefix": "3596bf2a4b586e9d103a80abc77acbc30bb5984494106510ff3e2f01e0bd7d79"
+      },
+      {
+        "_path": "lib/libjpeg.9.dylib",
+        "path_type": "hardlink",
+        "sha256": "36e2ff0c8691d23e490211aac3c26defb82e51225bd4c7cfc611d57657bdf1be",
+        "size_in_bytes": 267504,
+        "sha256_in_prefix": "36e2ff0c8691d23e490211aac3c26defb82e51225bd4c7cfc611d57657bdf1be"
+      },
+      {
+        "_path": "lib/libjpeg.a",
+        "path_type": "hardlink",
+        "sha256": "16f775f16c27832dd07bdb9b85169ca5b3b747d3b0119dbf51bade16b8e65247",
+        "size_in_bytes": 306400,
+        "sha256_in_prefix": "16f775f16c27832dd07bdb9b85169ca5b3b747d3b0119dbf51bade16b8e65247"
+      },
+      {
+        "_path": "lib/libjpeg.dylib",
+        "path_type": "softlink",
+        "sha256": "36e2ff0c8691d23e490211aac3c26defb82e51225bd4c7cfc611d57657bdf1be",
+        "size_in_bytes": 267504
+      },
+      {
+        "_path": "lib/pkgconfig/libjpeg.pc",
+        "prefix_placeholder": "/opt/miniconda3/conda-bld/jpeg_1757499014704/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pla",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "eb528e56f58250b0c5d91379a76caef913d10f45a0fd23b3b60aa03c40a29af9",
+        "size_in_bytes": 460,
+        "sha256_in_prefix": "3a777acddf72c063b7cdb004279f1bcbb93b6d1767e19a1da6b42dcfbe808c84"
+      },
+      {
+        "_path": "share/man/man1/cjpeg.1",
+        "path_type": "hardlink",
+        "sha256": "48ec5c639e4d0291dc760ed71b1aea22b80c6d1bc20149bd18ddb154ffb80f28",
+        "size_in_bytes": 13820,
+        "sha256_in_prefix": "48ec5c639e4d0291dc760ed71b1aea22b80c6d1bc20149bd18ddb154ffb80f28"
+      },
+      {
+        "_path": "share/man/man1/djpeg.1",
+        "path_type": "hardlink",
+        "sha256": "3a2a85b639674a733ec8f7f7089b3aa6e4c04f9075791351acd1464f835b98f6",
+        "size_in_bytes": 7937,
+        "sha256_in_prefix": "3a2a85b639674a733ec8f7f7089b3aa6e4c04f9075791351acd1464f835b98f6"
+      },
+      {
+        "_path": "share/man/man1/jpegtran.1",
+        "path_type": "hardlink",
+        "sha256": "fb2d68e0698aacadb6943e1be063b51dcd03588c1e5800b8b6216a4c9132c33f",
+        "size_in_bytes": 11173,
+        "sha256_in_prefix": "fb2d68e0698aacadb6943e1be063b51dcd03588c1e5800b8b6216a4c9132c33f"
+      },
+      {
+        "_path": "share/man/man1/rdjpgcom.1",
+        "path_type": "hardlink",
+        "sha256": "ef10e863fa912166d7d15e38b896c79a4bcfbe58f25e4f4c922da44ad7683620",
+        "size_in_bytes": 1703,
+        "sha256_in_prefix": "ef10e863fa912166d7d15e38b896c79a4bcfbe58f25e4f4c922da44ad7683620"
+      },
+      {
+        "_path": "share/man/man1/wrjpgcom.1",
+        "path_type": "hardlink",
+        "sha256": "bfa468f3a09be9b6ec7421d4daccf7e9776e0783636a9381937d2c0317f7d614",
+        "size_in_bytes": 2627,
+        "sha256_in_prefix": "bfa468f3a09be9b6ec7421d4daccf7e9776e0783636a9381937d2c0317f7d614"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/miniconda3/pkgs/jpeg-9f-h2f69dba_0",
+    "type": 1
+  }
+}

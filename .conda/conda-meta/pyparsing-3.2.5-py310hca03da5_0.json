@@ -1,0 +1,305 @@
+{
+  "name": "pyparsing",
+  "version": "3.2.5",
+  "build": "py310hca03da5_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/noarch",
+  "subdir": "osx-arm64",
+  "fn": "pyparsing-3.2.5-py310hca03da5_0.conda",
+  "md5": "893ec2b4e6e5004a2d3e127833fe39bc",
+  "url": "https://repo.anaconda.com/pkgs/main/osx-arm64/pyparsing-3.2.5-py310hca03da5_0.conda",
+  "sha256": "c601c1649add1a9868306e5084e1296d869b10c2f03377d4aeb0c18ad9548507",
+  "depends": [
+    "python >=3.10,<3.11.0a0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1763973807000,
+  "size": 514311,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/miniconda3/pkgs/pyparsing-3.2.5-py310hca03da5_0.conda",
+  "extracted_package_dir": "/opt/miniconda3/pkgs/pyparsing-3.2.5-py310hca03da5_0",
+  "files": [
+    "lib/python3.10/site-packages/pyparsing-3.2.5.dist-info/INSTALLER",
+    "lib/python3.10/site-packages/pyparsing-3.2.5.dist-info/METADATA",
+    "lib/python3.10/site-packages/pyparsing-3.2.5.dist-info/RECORD",
+    "lib/python3.10/site-packages/pyparsing-3.2.5.dist-info/REQUESTED",
+    "lib/python3.10/site-packages/pyparsing-3.2.5.dist-info/WHEEL",
+    "lib/python3.10/site-packages/pyparsing-3.2.5.dist-info/direct_url.json",
+    "lib/python3.10/site-packages/pyparsing-3.2.5.dist-info/licenses/LICENSE",
+    "lib/python3.10/site-packages/pyparsing/__init__.py",
+    "lib/python3.10/site-packages/pyparsing/__pycache__/__init__.cpython-310.pyc",
+    "lib/python3.10/site-packages/pyparsing/__pycache__/actions.cpython-310.pyc",
+    "lib/python3.10/site-packages/pyparsing/__pycache__/common.cpython-310.pyc",
+    "lib/python3.10/site-packages/pyparsing/__pycache__/core.cpython-310.pyc",
+    "lib/python3.10/site-packages/pyparsing/__pycache__/exceptions.cpython-310.pyc",
+    "lib/python3.10/site-packages/pyparsing/__pycache__/helpers.cpython-310.pyc",
+    "lib/python3.10/site-packages/pyparsing/__pycache__/results.cpython-310.pyc",
+    "lib/python3.10/site-packages/pyparsing/__pycache__/testing.cpython-310.pyc",
+    "lib/python3.10/site-packages/pyparsing/__pycache__/unicode.cpython-310.pyc",
+    "lib/python3.10/site-packages/pyparsing/__pycache__/util.cpython-310.pyc",
+    "lib/python3.10/site-packages/pyparsing/actions.py",
+    "lib/python3.10/site-packages/pyparsing/common.py",
+    "lib/python3.10/site-packages/pyparsing/core.py",
+    "lib/python3.10/site-packages/pyparsing/diagram/__init__.py",
+    "lib/python3.10/site-packages/pyparsing/diagram/__pycache__/__init__.cpython-310.pyc",
+    "lib/python3.10/site-packages/pyparsing/exceptions.py",
+    "lib/python3.10/site-packages/pyparsing/helpers.py",
+    "lib/python3.10/site-packages/pyparsing/py.typed",
+    "lib/python3.10/site-packages/pyparsing/results.py",
+    "lib/python3.10/site-packages/pyparsing/testing.py",
+    "lib/python3.10/site-packages/pyparsing/tools/__init__.py",
+    "lib/python3.10/site-packages/pyparsing/tools/__pycache__/__init__.cpython-310.pyc",
+    "lib/python3.10/site-packages/pyparsing/tools/__pycache__/cvt_pyparsing_pep8_names.cpython-310.pyc",
+    "lib/python3.10/site-packages/pyparsing/tools/cvt_pyparsing_pep8_names.py",
+    "lib/python3.10/site-packages/pyparsing/unicode.py",
+    "lib/python3.10/site-packages/pyparsing/util.py"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing-3.2.5.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing-3.2.5.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "cd543f26f0f59ac7b446f57cc91e8def7a3eb735fdd5e91c4e402b8725696eba",
+        "size_in_bytes": 5030,
+        "sha256_in_prefix": "cd543f26f0f59ac7b446f57cc91e8def7a3eb735fdd5e91c4e402b8725696eba"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing-3.2.5.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "4fe93c855db88d60d2a6acf87f91affb0044c6f30245ec5408a36d5827866f19",
+        "size_in_bytes": 2395,
+        "sha256_in_prefix": "4fe93c855db88d60d2a6acf87f91affb0044c6f30245ec5408a36d5827866f19"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing-3.2.5.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing-3.2.5.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "1b68144734c4b66791f27add5d425f3620775585718a03d0f9b110ba3a4d88db",
+        "size_in_bytes": 82,
+        "sha256_in_prefix": "1b68144734c4b66791f27add5d425f3620775585718a03d0f9b110ba3a4d88db"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing-3.2.5.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "7ec1252694035f78dd4e85ef6016a4020ba5395c644bc5a3836a8d8157cc7ffd",
+        "size_in_bytes": 88,
+        "sha256_in_prefix": "7ec1252694035f78dd4e85ef6016a4020ba5395c644bc5a3836a8d8157cc7ffd"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing-3.2.5.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "10d5120a16805804ffda8b688c220bfb4e8f39741b57320604d455a309e01972",
+        "size_in_bytes": 1023,
+        "sha256_in_prefix": "10d5120a16805804ffda8b688c220bfb4e8f39741b57320604d455a309e01972"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "5d6127ca231c53c7ee1ab8a9e7d769dfd943d70047b3befb10abff1ac7730fcd",
+        "size_in_bytes": 9039,
+        "sha256_in_prefix": "5d6127ca231c53c7ee1ab8a9e7d769dfd943d70047b3befb10abff1ac7730fcd"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "fc0738056427357dfa23ebb950f5833cb107b1fbfec45b620b07cdac5dae527c",
+        "size_in_bytes": 7074,
+        "sha256_in_prefix": "fc0738056427357dfa23ebb950f5833cb107b1fbfec45b620b07cdac5dae527c"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing/__pycache__/actions.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "7d3bf4b123c2f5a871a51a15ab46549f4ab05ca8b87f5813e71af33bd1d618d6",
+        "size_in_bytes": 8647,
+        "sha256_in_prefix": "7d3bf4b123c2f5a871a51a15ab46549f4ab05ca8b87f5813e71af33bd1d618d6"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing/__pycache__/common.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "4fc45d2d505e5dd75abae2d8dc8e742552fa32fc5c42acf736e900e3ef2c6b4e",
+        "size_in_bytes": 10955,
+        "sha256_in_prefix": "4fc45d2d505e5dd75abae2d8dc8e742552fa32fc5c42acf736e900e3ef2c6b4e"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing/__pycache__/core.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "85d119beaf4d84836091d5adc8f591741f38234675f21ffc0f3460d6730d2411",
+        "size_in_bytes": 201996,
+        "sha256_in_prefix": "85d119beaf4d84836091d5adc8f591741f38234675f21ffc0f3460d6730d2411"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing/__pycache__/exceptions.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "fc0a57a9085e991fbc6424293a3e04777d66f7005b857c66662650c2bfd26ede",
+        "size_in_bytes": 10718,
+        "sha256_in_prefix": "fc0a57a9085e991fbc6424293a3e04777d66f7005b857c66662650c2bfd26ede"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing/__pycache__/helpers.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "3f75db861312b2e972125ca003f84e6fb13ad845dc8b0339f65128533ba6c073",
+        "size_in_bytes": 35636,
+        "sha256_in_prefix": "3f75db861312b2e972125ca003f84e6fb13ad845dc8b0339f65128533ba6c073"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing/__pycache__/results.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "1947fe49e70f309b230ec67d9264e5518ec54717741cf5946652b00afdb3c164",
+        "size_in_bytes": 27747,
+        "sha256_in_prefix": "1947fe49e70f309b230ec67d9264e5518ec54717741cf5946652b00afdb3c164"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing/__pycache__/testing.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "b2fa2fa8cdc143161bb2c3db76f3a0977567f5f87ddafd5254c7086e68eda03d",
+        "size_in_bytes": 13534,
+        "sha256_in_prefix": "b2fa2fa8cdc143161bb2c3db76f3a0977567f5f87ddafd5254c7086e68eda03d"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing/__pycache__/unicode.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "fd3cb3927ca7010e7c6a1a215bef25269ebc8e104bd1cde3bf72b16ceb631299",
+        "size_in_bytes": 10239,
+        "sha256_in_prefix": "fd3cb3927ca7010e7c6a1a215bef25269ebc8e104bd1cde3bf72b16ceb631299"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing/__pycache__/util.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "d3c64d9965e406d56cb9215033614ceb4e833f40ce8a25926e0f05b5a8058e4a",
+        "size_in_bytes": 14366,
+        "sha256_in_prefix": "d3c64d9965e406d56cb9215033614ceb4e833f40ce8a25926e0f05b5a8058e4a"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing/actions.py",
+        "path_type": "hardlink",
+        "sha256": "70e2e7045bd10b5c2ad215b825eb865f47f28d8bad0460b247a72ab0b50c1cba",
+        "size_in_bytes": 7988,
+        "sha256_in_prefix": "70e2e7045bd10b5c2ad215b825eb865f47f28d8bad0460b247a72ab0b50c1cba"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing/common.py",
+        "path_type": "hardlink",
+        "sha256": "73ebeb52c65f36361940fc0e29b996d8b7168f9422b25eaf66ba0fd8bc00b69a",
+        "size_in_bytes": 14377,
+        "sha256_in_prefix": "73ebeb52c65f36361940fc0e29b996d8b7168f9422b25eaf66ba0fd8bc00b69a"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing/core.py",
+        "path_type": "hardlink",
+        "sha256": "c03ababf187873c57237c01b35444f111f49359093092c52af1b14c3a0d88347",
+        "size_in_bytes": 244142,
+        "sha256_in_prefix": "c03ababf187873c57237c01b35444f111f49359093092c52af1b14c3a0d88347"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing/diagram/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "fb3cef3cd87816d54cd1edfa09d0a9a4fe33fed4a236852ae9b6e720a7b333e2",
+        "size_in_bytes": 27100,
+        "sha256_in_prefix": "fb3cef3cd87816d54cd1edfa09d0a9a4fe33fed4a236852ae9b6e720a7b333e2"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing/diagram/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "2d83da36ed3209754170a21549232c80d5b0ec34d345f9d8e415366beae1c396",
+        "size_in_bytes": 19299,
+        "sha256_in_prefix": "2d83da36ed3209754170a21549232c80d5b0ec34d345f9d8e415366beae1c396"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing/exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "f2bc2c15c8858240c395f564ff3a28b3f85bb4979fba7cbba01f54521d8632a9",
+        "size_in_bytes": 10304,
+        "sha256_in_prefix": "f2bc2c15c8858240c395f564ff3a28b3f85bb4979fba7cbba01f54521d8632a9"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing/helpers.py",
+        "path_type": "hardlink",
+        "sha256": "a9c619e4b5965f1220ec63669657c58daf1934fbd686ac937dfb911677e7b3be",
+        "size_in_bytes": 41011,
+        "sha256_in_prefix": "a9c619e4b5965f1220ec63669657c58daf1934fbd686ac937dfb911677e7b3be"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing/results.py",
+        "path_type": "hardlink",
+        "sha256": "bc770bc6eb5070e99260efb9a14074ecb12891d3e992801cd3003b289f1b04c2",
+        "size_in_bytes": 27849,
+        "sha256_in_prefix": "bc770bc6eb5070e99260efb9a14074ecb12891d3e992801cd3003b289f1b04c2"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing/testing.py",
+        "path_type": "hardlink",
+        "sha256": "3f8cb2a7cfba5a212eef67d3540d4043a2ab5e98dbcc6d9cefc69d57023e4ef0",
+        "size_in_bytes": 15217,
+        "sha256_in_prefix": "3f8cb2a7cfba5a212eef67d3540d4043a2ab5e98dbcc6d9cefc69d57023e4ef0"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing/tools/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing/tools/__pycache__/__init__.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "df9061df2a4aae003613d338021ddf9a469047ceacea50a8f7199318b3cfc285",
+        "size_in_bytes": 149,
+        "sha256_in_prefix": "df9061df2a4aae003613d338021ddf9a469047ceacea50a8f7199318b3cfc285"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing/tools/__pycache__/cvt_pyparsing_pep8_names.cpython-310.pyc",
+        "path_type": "hardlink",
+        "sha256": "b46bffe98b059b4c42d5526cc0e581db537164a0dc8583cd43aa006e6f6652cb",
+        "size_in_bytes": 5114,
+        "sha256_in_prefix": "b46bffe98b059b4c42d5526cc0e581db537164a0dc8583cd43aa006e6f6652cb"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing/tools/cvt_pyparsing_pep8_names.py",
+        "path_type": "hardlink",
+        "sha256": "08abf120188324bbe66e756fde62b4b7235464ddee6f7790e19d5e3b9e31f3f5",
+        "size_in_bytes": 5369,
+        "sha256_in_prefix": "08abf120188324bbe66e756fde62b4b7235464ddee6f7790e19d5e3b9e31f3f5"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing/unicode.py",
+        "path_type": "hardlink",
+        "sha256": "7686a7bfb058401e0475045f7578a06a257f483859cb26814b082f544cfa7977",
+        "size_in_bytes": 10614,
+        "sha256_in_prefix": "7686a7bfb058401e0475045f7578a06a257f483859cb26814b082f544cfa7977"
+      },
+      {
+        "_path": "lib/python3.10/site-packages/pyparsing/util.py",
+        "path_type": "hardlink",
+        "sha256": "4a86355399c0b33b57a8a6cb3d503bc1798e3d0f02b7a35c179527231bae5e61",
+        "size_in_bytes": 14573,
+        "sha256_in_prefix": "4a86355399c0b33b57a8a6cb3d503bc1798e3d0f02b7a35c179527231bae5e61"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/miniconda3/pkgs/pyparsing-3.2.5-py310hca03da5_0",
+    "type": 1
+  }
+}
