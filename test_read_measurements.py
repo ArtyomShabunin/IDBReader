@@ -6,7 +6,7 @@ import sys
 from influxdb_reader import InfluxDBReader
 
 def main():
-    backup_path = "/Users/artyom/databases_influx/YarPGU_database"
+    backup_path = "/Users/artyom/databases_influx/CheGRES_database/data"
     # Используем временную директорию рядом с backup для экономии места
     temp_dir = "/Users/artyom/databases_influx/temp_restore"
     
@@ -15,7 +15,8 @@ def main():
     print(f"Временная директория: {temp_dir}")
     
     try:
-        reader = InfluxDBReader(backup_path, database="YarPGU", temp_dir=temp_dir)
+        # База данных будет определена автоматически из метаданных backup
+        reader = InfluxDBReader(backup_path, database=None, temp_dir=temp_dir)
         print(f"✅ База данных: {reader.database}")
         print()
         

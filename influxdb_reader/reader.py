@@ -337,11 +337,11 @@ class InfluxDBReader:
     
     def _find_influxd(self) -> Optional[str]:
         """Находит путь к influxd"""
-        # Проверяем conda окружение в нескольких местах
+        # Приоритетно проверяем conda окружение в текущем проекте
         project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
         conda_paths = [
+            os.path.join(project_root, ".conda", "bin", "influxd"),  # Приоритет: проект .conda
             os.path.join(os.getcwd(), ".conda", "bin", "influxd"),
-            os.path.join(project_root, ".conda", "bin", "influxd"),
         ]
         
         # Если backup_dir установлен, проверяем и относительно него
@@ -367,11 +367,11 @@ class InfluxDBReader:
     
     def _find_influx(self) -> Optional[str]:
         """Находит путь к influx CLI"""
-        # Проверяем conda окружение в нескольких местах
+        # Приоритетно проверяем conda окружение в текущем проекте
         project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
         conda_paths = [
+            os.path.join(project_root, ".conda", "bin", "influx"),  # Приоритет: проект .conda
             os.path.join(os.getcwd(), ".conda", "bin", "influx"),
-            os.path.join(project_root, ".conda", "bin", "influx"),
         ]
         
         # Если backup_dir установлен, проверяем и относительно него

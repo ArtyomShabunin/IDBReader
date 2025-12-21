@@ -108,7 +108,7 @@ def process_backup_directory(backup_dir):
 
 
 def main():
-    backup_dir = '/Users/artyom/databases_influx/YarPGU_database'
+    backup_dir = '/Users/artyom/databases_influx/CheGRES_database/data'
     
     if not os.path.exists(backup_dir):
         print(f"Директория не найдена: {backup_dir}", file=sys.stderr)
